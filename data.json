@@ -9,371 +9,371 @@
     ],
     "binDay": "Dienstag",
     "cleanDay": "Montag",
-    "icsUrl": "https://api.abfall.io/?key=80acad6c77fe9342ebafad29a8c58bf6&mode=export&idhousenumber=47629&wastetypes=18,127,27&timeperiod=20260101-20261231&showinactive=false&type=ics",
+    "icsUrl": "https://api.abfall.io/?key=80acad6c77fe9342ebafad29a8c58bf6&mode=export&idhousenumber=47629&wastetypes=18,127,27&timeperiod=20270101-20271231&showinactive=false&type=ics",
     "calendarEvents": [
       {
         "title": "Hausmüll",
-        "date": "2026-01-07"
+        "date": "2027-01-06"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-14"
+        "date": "2027-01-13"
       },
       {
         "title": "Altpapier",
-        "date": "2026-01-14"
+        "date": "2027-01-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-21"
+        "date": "2027-01-20"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-01-27"
+        "date": "2027-01-26"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-28"
+        "date": "2027-01-27"
       },
       {
         "title": "Altpapier",
-        "date": "2026-01-28"
+        "date": "2027-01-27"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-04"
+        "date": "2027-02-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-11"
+        "date": "2027-02-11"
       },
       {
         "title": "Altpapier",
-        "date": "2026-02-11"
+        "date": "2027-02-11"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-19"
+        "date": "2027-02-17"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-02-24"
+        "date": "2027-02-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-25"
+        "date": "2027-02-24"
       },
       {
         "title": "Altpapier",
-        "date": "2026-02-25"
+        "date": "2027-02-24"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-04"
+        "date": "2027-03-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-11"
+        "date": "2027-03-10"
       },
       {
         "title": "Altpapier",
-        "date": "2026-03-11"
+        "date": "2027-03-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-18"
+        "date": "2027-03-17"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-03-24"
+        "date": "2027-03-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-25"
+        "date": "2027-03-24"
       },
       {
         "title": "Altpapier",
-        "date": "2026-03-25"
+        "date": "2027-03-24"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-01"
+        "date": "2027-04-01"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-09"
+        "date": "2027-04-07"
       },
       {
         "title": "Altpapier",
-        "date": "2026-04-09"
+        "date": "2027-04-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-15"
+        "date": "2027-04-14"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-04-21"
+        "date": "2027-04-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-22"
+        "date": "2027-04-21"
       },
       {
         "title": "Altpapier",
-        "date": "2026-04-22"
+        "date": "2027-04-21"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-29"
+        "date": "2027-04-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-06"
+        "date": "2027-05-05"
       },
       {
         "title": "Altpapier",
-        "date": "2026-05-06"
+        "date": "2027-05-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-13"
+        "date": "2027-05-12"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-05-19"
+        "date": "2027-05-19"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-20"
+        "date": "2027-05-20"
       },
       {
         "title": "Altpapier",
-        "date": "2026-05-20"
+        "date": "2027-05-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-28"
+        "date": "2027-05-26"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-03"
+        "date": "2027-06-02"
       },
       {
         "title": "Altpapier",
-        "date": "2026-06-03"
+        "date": "2027-06-02"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-10"
+        "date": "2027-06-09"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-06-16"
+        "date": "2027-06-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-17"
+        "date": "2027-06-16"
       },
       {
         "title": "Altpapier",
-        "date": "2026-06-17"
+        "date": "2027-06-16"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-24"
+        "date": "2027-06-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-01"
+        "date": "2027-06-30"
       },
       {
         "title": "Altpapier",
-        "date": "2026-07-01"
+        "date": "2027-06-30"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-08"
+        "date": "2027-07-07"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-07-14"
+        "date": "2027-07-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-15"
+        "date": "2027-07-14"
       },
       {
         "title": "Altpapier",
-        "date": "2026-07-15"
+        "date": "2027-07-14"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-22"
+        "date": "2027-07-21"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-29"
+        "date": "2027-07-28"
       },
       {
         "title": "Altpapier",
-        "date": "2026-07-29"
+        "date": "2027-07-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-05"
+        "date": "2027-08-04"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-08-11"
+        "date": "2027-08-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-12"
+        "date": "2027-08-11"
       },
       {
         "title": "Altpapier",
-        "date": "2026-08-12"
+        "date": "2027-08-11"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-19"
+        "date": "2027-08-18"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-26"
+        "date": "2027-08-25"
       },
       {
         "title": "Altpapier",
-        "date": "2026-08-26"
+        "date": "2027-08-25"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-02"
+        "date": "2027-09-01"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-09-08"
+        "date": "2027-09-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-09"
+        "date": "2027-09-08"
       },
       {
         "title": "Altpapier",
-        "date": "2026-09-09"
+        "date": "2027-09-08"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-16"
+        "date": "2027-09-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-23"
+        "date": "2027-09-22"
       },
       {
         "title": "Altpapier",
-        "date": "2026-09-23"
+        "date": "2027-09-22"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-30"
+        "date": "2027-09-29"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-10-06"
+        "date": "2027-10-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-07"
+        "date": "2027-10-06"
       },
       {
         "title": "Altpapier",
-        "date": "2026-10-07"
+        "date": "2027-10-06"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-14"
+        "date": "2027-10-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-21"
+        "date": "2027-10-20"
       },
       {
         "title": "Altpapier",
-        "date": "2026-10-21"
+        "date": "2027-10-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-28"
+        "date": "2027-10-27"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-11-03"
+        "date": "2027-11-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-04"
+        "date": "2027-11-04"
       },
       {
         "title": "Altpapier",
-        "date": "2026-11-04"
+        "date": "2027-11-04"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-11"
+        "date": "2027-11-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-18"
+        "date": "2027-11-17"
       },
       {
         "title": "Altpapier",
-        "date": "2026-11-18"
+        "date": "2027-11-17"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-25"
+        "date": "2027-11-24"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-12-01"
+        "date": "2027-11-30"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-02"
+        "date": "2027-12-01"
       },
       {
         "title": "Altpapier",
-        "date": "2026-12-02"
+        "date": "2027-12-01"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-09"
+        "date": "2027-12-08"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-16"
+        "date": "2027-12-15"
       },
       {
         "title": "Altpapier",
-        "date": "2026-12-16"
+        "date": "2027-12-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-22"
+        "date": "2027-12-22"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-12-29"
+        "date": "2027-12-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-30"
+        "date": "2027-12-29"
       },
       {
         "title": "Altpapier",
-        "date": "2026-12-30"
+        "date": "2027-12-29"
       }
     ]
   },
@@ -386,299 +386,295 @@
     ],
     "binDay": "Dienstag",
     "cleanDay": "",
-    "icsUrl": "https://api.abfall.io/?key=80acad6c77fe9342ebafad29a8c58bf6&mode=export&idhousenumber=47631&wastetypes=18,1075,127&timeperiod=20260101-20261231&showinactive=false&type=ics",
+    "icsUrl": "https://api.abfall.io/?key=80acad6c77fe9342ebafad29a8c58bf6&mode=export&idhousenumber=47631&wastetypes=18,1075,127&timeperiod=20270101-20271231&showinactive=false&type=ics",
     "calendarEvents": [
       {
         "title": "Hausmüll",
-        "date": "2026-01-07"
+        "date": "2027-01-06"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-14"
+        "date": "2027-01-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-21"
+        "date": "2027-01-20"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-01-27"
+        "date": "2027-01-26"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-28"
+        "date": "2027-01-27"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-04"
+        "date": "2027-02-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-11"
+        "date": "2027-02-11"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-19"
+        "date": "2027-02-17"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-02-24"
+        "date": "2027-02-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-25"
+        "date": "2027-02-24"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-04"
+        "date": "2027-03-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-11"
+        "date": "2027-03-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-18"
+        "date": "2027-03-17"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-03-24"
+        "date": "2027-03-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-25"
+        "date": "2027-03-24"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-01"
+        "date": "2027-04-01"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-09"
+        "date": "2027-04-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-15"
+        "date": "2027-04-14"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-04-21"
+        "date": "2027-04-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-22"
+        "date": "2027-04-21"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-29"
+        "date": "2027-04-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-06"
+        "date": "2027-05-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-13"
+        "date": "2027-05-12"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-05-19"
+        "date": "2027-05-19"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-20"
+        "date": "2027-05-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-28"
+        "date": "2027-05-26"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-03"
+        "date": "2027-06-02"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-10"
+        "date": "2027-06-09"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-06-16"
+        "date": "2027-06-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-17"
+        "date": "2027-06-16"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-24"
+        "date": "2027-06-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-01"
+        "date": "2027-06-30"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-08"
+        "date": "2027-07-07"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-07-14"
+        "date": "2027-07-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-15"
+        "date": "2027-07-14"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-22"
+        "date": "2027-07-21"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-29"
+        "date": "2027-07-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-05"
+        "date": "2027-08-04"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-08-11"
+        "date": "2027-08-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-12"
+        "date": "2027-08-11"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-19"
+        "date": "2027-08-18"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-26"
+        "date": "2027-08-25"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-02"
+        "date": "2027-09-01"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-09-08"
+        "date": "2027-09-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-09"
+        "date": "2027-09-08"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-16"
+        "date": "2027-09-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-23"
+        "date": "2027-09-22"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-30"
+        "date": "2027-09-29"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-10-06"
+        "date": "2027-10-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-07"
+        "date": "2027-10-06"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-14"
+        "date": "2027-10-13"
       },
       {
         "title": "Laubsack",
-        "date": "2026-10-14"
+        "date": "2027-10-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-21"
+        "date": "2027-10-20"
       },
       {
         "title": "Laubsack",
-        "date": "2026-10-21"
+        "date": "2027-10-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-28"
+        "date": "2027-10-27"
       },
       {
         "title": "Laubsack",
-        "date": "2026-10-28"
+        "date": "2027-10-27"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-11-03"
-      },
-      {
-        "title": "Hausmüll",
-        "date": "2026-11-04"
+        "date": "2027-11-03"
       },
       {
         "title": "Laubsack",
-        "date": "2026-11-04"
+        "date": "2027-11-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-11"
-      },
-      {
-        "title": "Laubsack",
-        "date": "2026-11-11"
+        "date": "2027-11-04"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-18"
+        "date": "2027-11-10"
       },
       {
         "title": "Laubsack",
-        "date": "2026-11-18"
+        "date": "2027-11-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-25"
+        "date": "2027-11-17"
       },
       {
         "title": "Laubsack",
-        "date": "2026-11-25"
+        "date": "2027-11-17"
+      },
+      {
+        "title": "Hausmüll",
+        "date": "2027-11-24"
+      },
+      {
+        "title": "Laubsack",
+        "date": "2027-11-24"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-12-01"
+        "date": "2027-11-30"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Laubsack",
-        "date": "2026-12-02"
+        "date": "2027-12-01"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-09"
+        "date": "2027-12-08"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-16"
+        "date": "2027-12-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-22"
+        "date": "2027-12-22"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-12-29"
+        "date": "2027-12-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-30"
+        "date": "2027-12-29"
       }
     ]
   },
@@ -692,267 +688,267 @@
     ],
     "binDay": "Mittwoch",
     "cleanDay": "Dienstag",
-    "icsUrl": "https://api.abfall.io/?key=80acad6c77fe9342ebafad29a8c58bf6&mode=export&idhousenumber=35322&wastetypes=18,127&timeperiod=20260101-20261231&showinactive=false&type=ics",
+    "icsUrl": "https://api.abfall.io/?key=80acad6c77fe9342ebafad29a8c58bf6&mode=export&idhousenumber=35322&wastetypes=18,127&timeperiod=20270101-20271231&showinactive=false&type=ics",
     "calendarEvents": [
       {
         "title": "Hausmüll",
-        "date": "2026-01-06"
+        "date": "2027-01-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-13"
+        "date": "2027-01-12"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-01-19"
+        "date": "2027-01-18"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-20"
+        "date": "2027-01-19"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-01-27"
+        "date": "2027-01-26"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-03"
+        "date": "2027-02-02"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-10"
+        "date": "2027-02-10"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-02-16"
+        "date": "2027-02-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-18"
+        "date": "2027-02-16"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-02-24"
+        "date": "2027-02-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-03"
+        "date": "2027-03-02"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-10"
+        "date": "2027-03-09"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-03-16"
+        "date": "2027-03-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-17"
+        "date": "2027-03-16"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-24"
+        "date": "2027-03-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-03-31"
+        "date": "2027-03-31"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-08"
+        "date": "2027-04-06"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-04-13"
+        "date": "2027-04-12"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-14"
+        "date": "2027-04-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-21"
+        "date": "2027-04-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-04-28"
+        "date": "2027-04-27"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-05"
+        "date": "2027-05-04"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-05-11"
+        "date": "2027-05-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-12"
+        "date": "2027-05-11"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-19"
+        "date": "2027-05-19"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-05-27"
+        "date": "2027-05-25"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-02"
+        "date": "2027-06-01"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-06-08"
+        "date": "2027-06-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-09"
+        "date": "2027-06-08"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-16"
+        "date": "2027-06-15"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-23"
+        "date": "2027-06-22"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-06-30"
+        "date": "2027-06-29"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-07-06"
+        "date": "2027-07-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-07"
+        "date": "2027-07-06"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-14"
+        "date": "2027-07-13"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-21"
+        "date": "2027-07-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-07-28"
+        "date": "2027-07-27"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-08-03"
+        "date": "2027-08-02"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-04"
+        "date": "2027-08-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-11"
+        "date": "2027-08-10"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-18"
+        "date": "2027-08-17"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-08-25"
+        "date": "2027-08-24"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-08-31"
+        "date": "2027-08-30"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-01"
+        "date": "2027-08-31"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-08"
+        "date": "2027-09-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-15"
+        "date": "2027-09-14"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-22"
+        "date": "2027-09-21"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-09-28"
+        "date": "2027-09-27"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-09-29"
+        "date": "2027-09-28"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-06"
+        "date": "2027-10-05"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-13"
+        "date": "2027-10-12"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-20"
+        "date": "2027-10-19"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-10-26"
+        "date": "2027-10-25"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-10-27"
+        "date": "2027-10-26"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-03"
+        "date": "2027-11-03"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-10"
+        "date": "2027-11-09"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-17"
+        "date": "2027-11-16"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-11-23"
+        "date": "2027-11-22"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-11-24"
+        "date": "2027-11-23"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-01"
+        "date": "2027-11-30"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-08"
+        "date": "2027-12-07"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-15"
+        "date": "2027-12-14"
       },
       {
         "title": "Wertstofftonne",
-        "date": "2026-12-19"
+        "date": "2027-12-20"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-21"
+        "date": "2027-12-21"
       },
       {
         "title": "Hausmüll",
-        "date": "2026-12-29"
+        "date": "2027-12-28"
       }
     ]
   },
@@ -965,375 +961,371 @@
     ],
     "binDay": "Donnerstag",
     "cleanDay": "",
-    "icsUrl": "https://api.abfall.io/?key=51be67f3758f1fb57b420efe065c0663&mode=export&idhousenumber=78450&wastetypes=51,66,177&timeperiod=20260101-20261231&showinactive=false&type=ics",
+    "icsUrl": "https://api.abfall.io/?key=51be67f3758f1fb57b420efe065c0663&mode=export&idhousenumber=78450&wastetypes=51,66,177&timeperiod=20270101-20271231&showinactive=false&type=ics",
     "calendarEvents": [
       {
         "title": "Graue Tonne",
-        "date": "2026-01-02"
-      },
-      {
-        "title": "Graue Tonne",
-        "date": "2026-01-08"
+        "date": "2027-01-07"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-01-09"
+        "date": "2027-01-08"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-01-12"
+        "date": "2027-01-11"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-01-15"
+        "date": "2027-01-14"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-01-22"
+        "date": "2027-01-21"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-01-26"
+        "date": "2027-01-25"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-01-29"
+        "date": "2027-01-28"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-05"
+        "date": "2027-02-04"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-02-06"
+        "date": "2027-02-05"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-02-09"
+        "date": "2027-02-09"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-12"
+        "date": "2027-02-12"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-20"
+        "date": "2027-02-18"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-02-23"
+        "date": "2027-02-22"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-26"
+        "date": "2027-02-25"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-05"
+        "date": "2027-03-04"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-03-06"
+        "date": "2027-03-05"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-03-09"
+        "date": "2027-03-08"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-12"
+        "date": "2027-03-11"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-19"
+        "date": "2027-03-18"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-03-23"
+        "date": "2027-03-20"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-26"
+        "date": "2027-03-24"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-01"
+        "date": "2027-04-02"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-04-02"
+        "date": "2027-04-03"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-04-07"
+        "date": "2027-04-05"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-10"
+        "date": "2027-04-08"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-16"
+        "date": "2027-04-15"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-04-20"
+        "date": "2027-04-19"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-23"
+        "date": "2027-04-22"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-29"
+        "date": "2027-04-29"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-04-30"
+        "date": "2027-04-30"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-05-04"
+        "date": "2027-05-03"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-07"
+        "date": "2027-05-07"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-15"
+        "date": "2027-05-13"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-05-18"
+        "date": "2027-05-18"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-21"
+        "date": "2027-05-21"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-29"
+        "date": "2027-05-28"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-05-30"
+        "date": "2027-05-29"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-01"
+        "date": "2027-05-31"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-05"
+        "date": "2027-06-03"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-11"
+        "date": "2027-06-10"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-15"
+        "date": "2027-06-14"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-18"
+        "date": "2027-06-17"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-25"
+        "date": "2027-06-24"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-06-26"
+        "date": "2027-06-25"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-29"
+        "date": "2027-06-28"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-02"
+        "date": "2027-07-01"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-09"
+        "date": "2027-07-08"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-07-13"
+        "date": "2027-07-12"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-16"
+        "date": "2027-07-15"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-23"
+        "date": "2027-07-22"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-07-24"
+        "date": "2027-07-23"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-07-27"
+        "date": "2027-07-26"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-30"
+        "date": "2027-07-29"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-06"
+        "date": "2027-08-05"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-08-10"
+        "date": "2027-08-09"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-13"
+        "date": "2027-08-12"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-20"
+        "date": "2027-08-19"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-08-21"
+        "date": "2027-08-20"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-08-24"
+        "date": "2027-08-23"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-27"
+        "date": "2027-08-26"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-03"
+        "date": "2027-09-02"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-09-07"
+        "date": "2027-09-06"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-10"
+        "date": "2027-09-09"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-17"
+        "date": "2027-09-16"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-09-18"
+        "date": "2027-09-17"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-09-21"
+        "date": "2027-09-20"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-24"
+        "date": "2027-09-23"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-01"
+        "date": "2027-09-30"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-10-05"
+        "date": "2027-10-04"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-08"
+        "date": "2027-10-07"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-15"
+        "date": "2027-10-14"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-10-16"
+        "date": "2027-10-15"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-10-19"
+        "date": "2027-10-18"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-22"
+        "date": "2027-10-21"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-29"
+        "date": "2027-10-28"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-02"
+        "date": "2027-11-02"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-05"
+        "date": "2027-11-05"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-12"
+        "date": "2027-11-11"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-11-13"
+        "date": "2027-11-12"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-16"
+        "date": "2027-11-15"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-19"
+        "date": "2027-11-18"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-26"
+        "date": "2027-11-25"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-30"
+        "date": "2027-11-29"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-03"
+        "date": "2027-12-02"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-10"
+        "date": "2027-12-09"
       },
       {
         "title": "Blaue Tonne",
-        "date": "2026-12-11"
+        "date": "2027-12-10"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-12-14"
+        "date": "2027-12-13"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-17"
+        "date": "2027-12-16"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-23"
+        "date": "2027-12-23"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-12-28"
+        "date": "2027-12-27"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-31"
+        "date": "2027-12-30"
       }
     ]
   },
@@ -1347,319 +1339,319 @@
     ],
     "binDay": "Freitag",
     "cleanDay": "Donnerstag",
-    "icsUrl": "https://api.abfall.io/?key=51be67f3758f1fb57b420efe065c0663&mode=export&idhousenumber=3382&wastetypes=66,1582&timeperiod=20260101-20261231&showinactive=false&type=ics",
+    "icsUrl": "https://api.abfall.io/?key=51be67f3758f1fb57b420efe065c0663&mode=export&idhousenumber=3382&wastetypes=66,1582&timeperiod=20270101-20271231&showinactive=false&type=ics",
     "calendarEvents": [
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-01-06"
+        "date": "2027-01-05"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-01-12"
+        "date": "2027-01-11"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-01-13"
+        "date": "2027-01-12"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-01-20"
+        "date": "2027-01-19"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-01-26"
+        "date": "2027-01-25"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-01-27"
+        "date": "2027-01-26"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-02-03"
+        "date": "2027-02-02"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-02-09"
+        "date": "2027-02-09"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-02-10"
+        "date": "2027-02-10"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-02-18"
+        "date": "2027-02-16"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-02-23"
+        "date": "2027-02-22"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-02-24"
+        "date": "2027-02-23"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-03-03"
+        "date": "2027-03-02"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-03-09"
+        "date": "2027-03-08"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-03-10"
+        "date": "2027-03-09"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-03-17"
+        "date": "2027-03-16"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-03-23"
+        "date": "2027-03-20"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-03-24"
+        "date": "2027-03-22"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-03-30"
+        "date": "2027-03-31"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-04-07"
+        "date": "2027-04-05"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-04-08"
+        "date": "2027-04-06"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-04-14"
+        "date": "2027-04-13"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-04-20"
+        "date": "2027-04-19"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-04-21"
+        "date": "2027-04-20"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-04-27"
+        "date": "2027-04-27"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-05-04"
+        "date": "2027-05-03"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-05-05"
+        "date": "2027-05-04"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-05-12"
+        "date": "2027-05-11"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-05-18"
+        "date": "2027-05-18"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-05-19"
+        "date": "2027-05-19"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-05-27"
+        "date": "2027-05-25"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-01"
+        "date": "2027-05-31"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-06-02"
+        "date": "2027-06-01"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-06-09"
+        "date": "2027-06-08"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-15"
+        "date": "2027-06-14"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-06-16"
+        "date": "2027-06-15"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-06-23"
+        "date": "2027-06-22"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-29"
+        "date": "2027-06-28"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-06-30"
+        "date": "2027-06-29"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-07-07"
+        "date": "2027-07-06"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-07-13"
+        "date": "2027-07-12"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-07-14"
+        "date": "2027-07-13"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-07-21"
+        "date": "2027-07-20"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-07-27"
+        "date": "2027-07-26"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-07-28"
+        "date": "2027-07-27"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-08-04"
+        "date": "2027-08-03"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-08-10"
+        "date": "2027-08-09"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-08-11"
+        "date": "2027-08-10"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-08-18"
+        "date": "2027-08-17"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-08-24"
+        "date": "2027-08-23"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-08-25"
+        "date": "2027-08-24"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-09-01"
+        "date": "2027-08-31"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-09-07"
+        "date": "2027-09-06"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-09-08"
+        "date": "2027-09-07"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-09-15"
+        "date": "2027-09-14"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-09-21"
+        "date": "2027-09-20"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-09-22"
+        "date": "2027-09-21"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-09-29"
+        "date": "2027-09-28"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-10-05"
+        "date": "2027-10-04"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-10-06"
+        "date": "2027-10-05"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-10-13"
+        "date": "2027-10-12"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-10-19"
+        "date": "2027-10-18"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-10-20"
+        "date": "2027-10-19"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-10-27"
+        "date": "2027-10-26"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-02"
+        "date": "2027-11-02"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-11-03"
+        "date": "2027-11-03"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-11-10"
+        "date": "2027-11-09"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-16"
+        "date": "2027-11-15"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-11-17"
+        "date": "2027-11-16"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-11-24"
+        "date": "2027-11-23"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-30"
+        "date": "2027-11-29"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-12-01"
+        "date": "2027-11-30"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-12-08"
+        "date": "2027-12-07"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-12-14"
+        "date": "2027-12-13"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-12-15"
+        "date": "2027-12-14"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-12-21"
+        "date": "2027-12-21"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-12-28"
+        "date": "2027-12-27"
       },
       {
         "title": "Graue Tonne gewerblich",
-        "date": "2026-12-29"
+        "date": "2027-12-28"
       }
     ]
   },
@@ -1672,323 +1664,319 @@
     ],
     "binDay": "Montag",
     "cleanDay": "",
-    "icsUrl": "https://api.abfall.io/?key=51be67f3758f1fb57b420efe065c0663&mode=export&idhousenumber=69956&wastetypes=66,177&timeperiod=20260101-20261231&showinactive=false&type=ics",
+    "icsUrl": "https://api.abfall.io/?key=51be67f3758f1fb57b420efe065c0663&mode=export&idhousenumber=69956&wastetypes=66,177&timeperiod=20270101-20271231&showinactive=false&type=ics",
     "calendarEvents": [
       {
         "title": "Graue Tonne",
-        "date": "2026-01-02"
-      },
-      {
-        "title": "Graue Tonne",
-        "date": "2026-01-08"
+        "date": "2027-01-07"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-01-12"
+        "date": "2027-01-11"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-01-15"
+        "date": "2027-01-14"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-01-22"
+        "date": "2027-01-21"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-01-26"
+        "date": "2027-01-25"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-01-29"
+        "date": "2027-01-28"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-05"
+        "date": "2027-02-04"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-02-09"
+        "date": "2027-02-09"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-12"
+        "date": "2027-02-12"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-20"
+        "date": "2027-02-18"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-02-23"
+        "date": "2027-02-22"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-02-26"
+        "date": "2027-02-25"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-05"
+        "date": "2027-03-04"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-03-09"
+        "date": "2027-03-08"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-12"
+        "date": "2027-03-11"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-19"
+        "date": "2027-03-18"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-03-23"
+        "date": "2027-03-20"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-03-26"
+        "date": "2027-03-24"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-01"
+        "date": "2027-04-02"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-04-07"
+        "date": "2027-04-05"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-10"
+        "date": "2027-04-08"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-16"
+        "date": "2027-04-15"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-04-20"
+        "date": "2027-04-19"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-23"
+        "date": "2027-04-22"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-04-29"
+        "date": "2027-04-29"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-05-04"
+        "date": "2027-05-03"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-07"
+        "date": "2027-05-07"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-15"
+        "date": "2027-05-13"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-05-18"
+        "date": "2027-05-18"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-21"
+        "date": "2027-05-21"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-05-29"
+        "date": "2027-05-28"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-01"
+        "date": "2027-05-31"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-05"
+        "date": "2027-06-03"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-11"
+        "date": "2027-06-10"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-15"
+        "date": "2027-06-14"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-18"
+        "date": "2027-06-17"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-06-25"
+        "date": "2027-06-24"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-06-29"
+        "date": "2027-06-28"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-02"
+        "date": "2027-07-01"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-09"
+        "date": "2027-07-08"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-07-13"
+        "date": "2027-07-12"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-16"
+        "date": "2027-07-15"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-23"
+        "date": "2027-07-22"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-07-27"
+        "date": "2027-07-26"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-07-30"
+        "date": "2027-07-29"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-06"
+        "date": "2027-08-05"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-08-10"
+        "date": "2027-08-09"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-13"
+        "date": "2027-08-12"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-20"
+        "date": "2027-08-19"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-08-24"
+        "date": "2027-08-23"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-08-27"
+        "date": "2027-08-26"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-03"
+        "date": "2027-09-02"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-09-07"
+        "date": "2027-09-06"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-10"
+        "date": "2027-09-09"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-17"
+        "date": "2027-09-16"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-09-21"
+        "date": "2027-09-20"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-09-24"
+        "date": "2027-09-23"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-01"
+        "date": "2027-09-30"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-10-05"
+        "date": "2027-10-04"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-08"
+        "date": "2027-10-07"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-15"
+        "date": "2027-10-14"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-10-19"
+        "date": "2027-10-18"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-22"
+        "date": "2027-10-21"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-10-29"
+        "date": "2027-10-28"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-02"
+        "date": "2027-11-02"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-05"
+        "date": "2027-11-05"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-12"
+        "date": "2027-11-11"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-16"
+        "date": "2027-11-15"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-19"
+        "date": "2027-11-18"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-11-26"
+        "date": "2027-11-25"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-11-30"
+        "date": "2027-11-29"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-03"
+        "date": "2027-12-02"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-10"
+        "date": "2027-12-09"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-12-14"
+        "date": "2027-12-13"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-17"
+        "date": "2027-12-16"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-23"
+        "date": "2027-12-23"
       },
       {
         "title": "Gelbe Tonne",
-        "date": "2026-12-28"
+        "date": "2027-12-27"
       },
       {
         "title": "Graue Tonne",
-        "date": "2026-12-31"
+        "date": "2027-12-30"
       }
     ]
   },
@@ -2002,7 +1990,7 @@
     ],
     "binDay": "Freitag",
     "cleanDay": "Mittwoch",
-    "icsUrl": "https://abfallkalender.regioit.de/kalender-oberhausen/downloadfile.jsp?format=ics&jahr=2026&ort=Oberhausen&strStatic=T2JlcmhhdXNlbmRlZmF1bHRMaW5zaW5nZW5zdHJh32U%3D&hnrStatic=T2JlcmhhdXNlbjQ2MDQ1TGluc2luZ2Vuc3RyYd9lMg%3D%3D&zeit=-%3A00%3A00&fraktion=0&fraktion=5&fraktion=6&fraktion=7&fraktion=10&fraktion=11",
+    "icsUrl": "https://abfallkalender.regioit.de/kalender-oberhausen/downloadfile.jsp?format=ics&jahr=2027&ort=Oberhausen&strStatic=T2JlcmhhdXNlbmRlZmF1bHRMaW5zaW5nZW5zdHJh32U%3D&hnrStatic=T2JlcmhhdXNlbjQ2MDQ1TGluc2luZ2Vuc3RyYd9lMg%3D%3D&zeit=-%3A00%3A00&fraktion=0&fraktion=5&fraktion=6&fraktion=7&fraktion=10&fraktion=11",
     "calendarEvents": []
   }
 ]
